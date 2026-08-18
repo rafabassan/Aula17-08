@@ -1,0 +1,221 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: rgb(red, green, blue);
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+h1{
+    font-size: 20px;
+}
+
+div{
+    background-color: beige;
+    border: 1px solid red;
+    width: 40vw;
+    border-radius: 40px;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.13);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+img{
+    margin-top: 30px;
+    width: 30%;
+}
+
+#celular-pequeno{
+    display: none;
+
+}
+#celular-medio{
+    display: none;
+
+}
+
+#tablet{
+    display: none;
+}
+
+#notebook{
+    display: none;
+
+}
+
+#desktop{
+    display: block;
+}
+
+#monitores-grandes{
+    display: none;
+}
+
+@media(max-width:480px) {
+#celular-pequeno{
+    display: none;
+
+}
+#celular-medio{
+    display: none;
+
+}
+
+#tablet{
+    display: none;
+}
+
+#notebook{
+    display: none;
+
+}
+
+#desktop{
+    display: none;
+}
+
+#monitores-grandes{
+    display: none;
+}
+}
+
+body{
+    background-color: brown;
+}
+
+
+@media(max-width:481px) and (max-width:768px) {
+    #celular-pequeno{
+    display: none;
+
+}
+#celular-medio{
+    display: block;
+
+}
+
+#tablet{
+    display: none;
+}
+
+#notebook{
+    display: none;
+
+}
+
+#desktop{
+    display: none;
+}
+
+#monitores-grandes{
+    display: none;
+}
+}
+body{
+    background-color: blue;
+}
+
+
+@media(max-width:769px) and (max-width:1024px) {
+#celular-pequeno{
+    display: none;
+
+}
+#celular-medio{
+    display: none;
+
+}
+
+#tablet{
+    display: block;
+}
+
+#notebook{
+    display: none;
+
+}
+
+#desktop{
+    display: none;
+}
+
+#monitores-grandes{
+    display: none;
+}
+}
+
+body{
+    background-color: blue;
+}
+
+
+@media(max-width:1025px) and (max-width:1440px) {
+#celular-pequeno{
+    display: none;
+
+}
+#celular-medio{
+    display: none;
+
+}
+
+#tablet{
+    display: none;
+}
+
+#notebook{
+    display: block;
+
+}
+
+#desktop{
+    display: none;
+}
+
+#monitores-grandes{
+    display: none;
+}
+}
+body{
+    background-color: aqua;
+}
+
+
+
+
+@media(max-width: 1921px) and (max-width:1921px) {
+#celular-pequeno{
+    display: none;
+
+}
+#celular-medio{
+    display: none;
+
+}
+
+#tablet{
+    display: none;
+}
+
+#notebook{
+    display: none;
+
+}
+
+#desktop{
+    display: block;
+}
+
+#monitores-grandes{
+    display: none;
+}
+}
+body{
+    background-color: bisque;
+}
